@@ -1,0 +1,97 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Results | Student Management System</title>
+<link rel="stylesheet" href="result.css">
+
+</head><body><nav class="navbar"><h1>🎓 Student Management System</h1>
+
+
+<div class="nav-links">
+
+    <a href="dashboard.html">Dashboard</a>
+
+    <a href="index.html">Students</a>
+
+    <a href="attendance.html">Attendance</a>
+
+    <a href="result.html" class="active">Results</a>
+
+    <a href="fees.html">Fees</a>
+
+    <button id="logoutBtn">
+        Logout
+    </button>
+
+</div>
+
+</nav><main class="container"><section class="heading"><h2>📊 Result Management</h2>
+
+<p>Add and manage student results</p>
+
+</section><section class="card"><h3>Add Student Result</h3><form id="resultForm"><div class="form-group"><label>Select Student</label>
+
+<select id="resultStudent" required>
+
+    <option value="">
+        Select a student
+    </option>
+
+</select>
+
+</div><div class="form-group"><label>Subject</label>
+
+<input
+    type="text"
+    id="subject"
+    placeholder="Enter subject name"
+    required>
+
+</div><div class="form-group"><label>Maximum Marks</label>
+
+<input
+    type="number"
+    id="maximumMarks"
+    placeholder="Enter maximum marks"
+    min="1"
+    required>
+
+</div><div class="form-group"><label>Obtained Marks</label>
+
+<input
+    type="number"
+    id="obtainedMarks"
+    placeholder="Enter obtained marks"
+    min="0"
+    required>
+
+</div><button
+type="submit"
+class="submit-btn">
+
+Save Result
+
+</button></form></section><section class="records-section"><div class="records-heading"><h3>Result Records</h3>
+
+</div><div class="table-container"><table><thead><tr><th>S.No.</th>
+
+<th>Student Name</th>
+
+<th>Subject</th>
+
+<th>Marks</th>
+
+<th>Percentage</th>
+
+<th>Grade</th>
+
+<th>Status</th>
+
+</tr></thead><tbody id="resultTable"><tr><td colspan="7">
+
+    No result records found.
+
+</td>
+
+</tr></tbody></table></div></section></main><script type="module" src="result.js"></script></body></html>

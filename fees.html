@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Fees Management</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<nav class="navbar">
+
+<h1>🎓 Student Management System</h1>
+
+<div class="nav-links">
+
+<a href="dashboard.html">Dashboard</a>
+
+<a href="index.html">Students</a>
+
+<a href="attendance.html">Attendance</a>
+
+<a href="result.html">Results</a>
+
+<a href="fees.html" class="active">Fees</a>
+
+<a href="courses.html">Courses</a>
+
+</div>
+
+</nav>
+
+
+
+<main class="container">
+
+
+<section class="heading">
+
+<h2>💰 Fees Management</h2>
+
+<p>
+Manage student fee records easily
+</p>
+
+</section>
+
+
+
+
+<section class="card">
+
+
+<h3>➕ Add Fees Record</h3>
+
+
+<form id="feesForm">
+
+
+<div class="form-group">
+
+<label>
+Student Name
+</label>
+
+<input
+type="text"
+id="studentName"
+placeholder="Enter student name"
+required>
+
+</div>
+
+
+
+<div class="form-group">
+
+<label>
+Roll Number
+</label>
+
+<input
+type="text"
+id="rollNumber"
+placeholder="Enter roll number"
+required>
+
+</div>
+
+
+
+<div class="form-group">
+
+<label>
+Course
+</label>
+
+<input
+type="text"
+id="course"
+placeholder="Enter course"
+required>
+
+</div>
+
+
+
+<div class="form-group">
+
+<label>
+Total Fees
+</label>
+
+<input
+type="number"
+id="totalFees"
+placeholder="Enter total fees"
+required>
+
+</div>
+
+
+
+<div class="form-group">
+
+<label>
+Paid Fees
+</label>
+
+<input
+type="number"
+id="paidFees"
+placeholder="Enter paid fees"
+required>
+
+</div>
+
+
+
+<div class="form-group">
+
+<label>
+Payment Status
+</label>
+
+<select id="status">
+
+<option value="Paid">
+Paid
+</option>
+
+<option value="Pending">
+Pending
+</option>
+
+</select>
+
+</div>
+
+
+
+<button
+type="submit"
+class="submit-btn">
+
+Add Fees
+
+</button>
+
+
+</form>
+
+
+</section>
+
+
+
+
+
+<section class="records-section">
+
+
+<div class="records-heading">
+
+<h3>
+📄 Fees Records
+</h3>
+
+</div>
+
+
+<div class="table-container">
+
+
+<table>
+
+
+<thead>
+
+<tr>
+
+<th>
+S.No
+</th>
+
+<th>
+Name
+</th>
+
+<th>
+Roll
+</th>
+
+<th>
+Course
+</th>
+
+<th>
+Total Fees
+</th>
+
+<th>
+Paid
+</th>
+
+<th>
+Status
+</th>
+
+<th>
+Action
+</th>
+
+</tr>
+
+</thead>
+
+
+
+<tbody id="feesTable">
+
+</tbody>
+
+
+</table>
+
+
+</div>
+
+
+</section>
+
+
+</main>
+
+
+
+<script
+type="module"
+src="fees.js">
+</script>
+
+
+</body>
+
+</html>

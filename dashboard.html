@@ -1,0 +1,187 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard | Student Management System</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head><body<nav class="navbar">
+
+<h1>🎓 Student Management System</h1>
+
+<div class="nav-links">
+
+<a href="dashboard.html" class="active">
+Dashboard
+</a>
+
+<a href="index.html">
+Students
+</a>
+
+<a href="attendance.html">
+Attendance
+</a>
+
+<a href="result.html">
+Results
+</a>
+
+<a href="fees.html">
+Fees
+</a>
+
+<a href="courses.html">
+Courses
+</a>
+
+</div>
+
+</nav>
+
+
+
+<main class="container">
+
+    <section class="heading">
+
+        <h2>📊 Dashboard</h2>
+
+        <p>Overview of your Student Management System</p>
+
+    </section>
+
+
+    <section class="dashboard-cards">
+
+        <div class="dashboard-card">
+
+            <div class="card-icon">👨‍🎓</div>
+
+            <div>
+
+                <p>Total Students</p>
+
+                <h3 id="totalStudents">0</h3>
+
+            </div>
+
+        </div>
+
+
+        <div class="dashboard-card">
+
+            <div class="card-icon">📅</div>
+
+            <div>
+
+                <p>Attendance Records</p>
+
+                <h3 id="totalAttendance">0</h3>
+
+            </div>
+
+        </div>
+
+
+        <div class="dashboard-card">
+
+            <div class="card-icon">📊</div>
+
+            <div>
+
+                <p>Total Results</p>
+
+                <h3 id="totalResults">0</h3>
+
+            </div>
+
+        </div>
+
+<div class="dashboard-card">
+
+    <div class="card-icon">
+        📚
+    </div>
+
+    <div>
+        <p>Total Courses</p>
+        <h3 id="totalCourses">0</h3>
+    </div>
+
+</div>
+        <div class="dashboard-card">
+
+            <div class="card-icon">💰</div>
+                <p>Fee Records</p>
+
+                <h3 id="totalFees">0</h3>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="card">
+
+        <h3>👋 Welcome</h3>
+
+        <p>
+            Welcome to the Student Management System Dashboard.
+            Use the navigation menu to manage students, attendance,
+            results and fees.
+        </p>
+
+    </section>
+
+
+    <section class="records-section">
+
+        <h3>Recent Students</h3>
+
+        <div class="table-container">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>S.No.</th>
+
+                        <th>Student Name</th>
+
+                        <th>Roll Number</th>
+
+                        <th>Email</th>
+
+                        <th>Course</th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody id="recentStudents">
+
+                    <tr>
+
+                        <td colspan="5">
+                            No students found.
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+</main>
+<script type="module" src="dashboard.js"></script>
+</body></html>
